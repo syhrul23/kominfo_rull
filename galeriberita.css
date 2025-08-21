@@ -553,12 +553,11 @@ html {
 }
 .pagination {
   display: flex;
+  display: flex;               /* centering */
+  align-items: center;         /* vertikal tengah */
+  justify-content: center;     /* horizontal tengah */
   
   .page-numbers {
-    display: flex;               /* centering */
-    align-items: center;         /* vertikal tengah */
-    justify-content: center;     /* horizontal tengah */
-
     padding: 0;                  /* biar ukuran fix sama lingkaran */
     border-radius: 50%;
     width: 2rem;

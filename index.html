@@ -347,12 +347,10 @@
     Copyright © 2025 Dinas Kominfo Kota Bogor. All Right Reserved.
   </div>
   </footer>
-  <!-- Footer -->
-
-  
+  <!-- Footer --> 
   <script src="https://website-widgets.pages.dev/dist/sienna.min.js" data-asw-lang="id" data-asw-position="hidden"></script>
   <script src="scripts.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 
 <div id="modalPenilaian" class="modal">
   <div class="modal-content">
@@ -382,36 +380,69 @@
   </div>
 </div>
 <script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const btn = document.getElementById("searchBtn");
-    let searchBox = null; // biar bisa toggle
+document.addEventListener("DOMContentLoaded", function () {
+  const btn = document.getElementById("searchBtn");
+  const tooltip = btn.querySelector(".tooltip-text");
+  let searchBox = null;
 
-    btn.addEventListener("click", function (e) {
-      e.preventDefault();
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
 
-      if (!searchBox) {
-        // bikin elemen input
-        searchBox = document.createElement("input");
-        searchBox.type = "text";
-        searchBox.placeholder = "Cari di sini...";
-        searchBox.style.marginLeft = "8px";  // biar nempel di kanan button
-        searchBox.style.padding = "4px";
+    if (!searchBox) {
+      // buat search bar popup
+      searchBox = document.createElement("div");
+      searchBox.innerHTML = `
+        <input type="text" placeholder="Cari di sini..." />
 
-        // sisipkan input setelah tombol
-        btn.parentNode.insertBefore(searchBox, btn.nextSibling);
+      `;
 
-        searchBox.focus();
+      // styling popup container
+      searchBox.style.position = "absolute";
+      searchBox.style.top = "50%";
+      searchBox.style.left = "-450%"; // geser ke kanan tombol
+      searchBox.style.transform = "translateY(-50%)";
+      searchBox.style.background = "white";
+      searchBox.style.padding = "6px 10px";
+      searchBox.style.borderRadius = "10px";
+      searchBox.style.boxShadow = "0 6px 12px rgba(0,0,0,0.15)";
+      searchBox.style.display = "flex";
+      searchBox.style.gap = "8px";
+      searchBox.style.alignItems = "center";
+      searchBox.style.transition = "all 0.3s ease";
+
+      // styling input
+      const input = searchBox.querySelector("input");
+      input.style.border = "1px solid #ccc";
+      input.style.borderRadius = "6px";
+      input.style.padding = "6px 10px";
+      input.style.width = "200px";
+      input.style.outline = "none";
+      input.style.transition = "border 0.3s ease";
+      input.addEventListener("focus", () => {
+        input.style.border = "1px solid #007bff";
+      });
+      input.addEventListener("blur", () => {
+        input.style.border = "1px solid #ccc";
+      });
+
+      btn.appendChild(searchBox);
+
+      // sembunyikan label pencarian
+      tooltip.style.display = "none";
+      input.focus();
+    } else {
+      // toggle show / hide
+      if (searchBox.style.display === "none") {
+        searchBox.style.display = "flex";
+        tooltip.style.display = "none";
+        searchBox.querySelector("input").focus();
       } else {
-        // toggle
-        if (searchBox.style.display === "none") {
-          searchBox.style.display = "inline-block";
-          searchBox.focus();
-        } else {
-          searchBox.style.display = "none";
-        }
+        searchBox.style.display = "none";
+        tooltip.style.display = "inline";
       }
-    });
+    }
   });
+});
 </script>
 </body>
 </html>

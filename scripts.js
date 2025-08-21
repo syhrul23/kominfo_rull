@@ -107,39 +107,5 @@ window.onclick = function(event) {
     modalMonitoring.style.display = 'none';
   }
 }
- document.addEventListener("DOMContentLoaded", function () {
-    const btn = document.getElementById("searchBtn");
-    let searchBox = null; // biar bisa toggle
-
-    btn.addEventListener("click", function (e) {
-      e.preventDefault();
-
-      // kalau belum ada searchBox → buat
-      if (!searchBox) {
-        searchBox = document.createElement("div");
-        searchBox.innerHTML = `
-          <input type="text" placeholder="Cari di sini..." />
-          <button><i class="fas fa-search"></i></button>
-        `;
-        searchBox.style.position = "fixed";
-        searchBox.style.bottom = "80px";
-        searchBox.style.right = "20px";
-        searchBox.style.background = "white";
-        searchBox.style.padding = "8px";
-        searchBox.style.borderRadius = "8px";
-        searchBox.style.boxShadow = "0 4px 8px rgba(0,0,0,0.2)";
-        document.body.appendChild(searchBox);
-        searchBox.querySelector("input").focus();
-      } else {
-        // toggle show / hide
-        if (searchBox.style.display === "none") {
-          searchBox.style.display = "block";
-          searchBox.querySelector("input").focus();
-        } else {
-          searchBox.style.display = "none";
-        }
-      }
-    });
-  });
 });
 
