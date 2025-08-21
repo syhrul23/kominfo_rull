@@ -157,33 +157,50 @@
 <!-- Banner Bogor -->
   <!-- Layanan -->
   <section class="layanan-baru" id="layanan">
-  <h2>APA LAYANAN YANG KAMI MILIKI?</h2>
-  <p>Sejumlah komponen dan resource yang diterapkan untuk memenuhi kebutuhan instansi pemerintahan Kota Bogor</p>
+   <h2>APA LAYANAN YANG KAMI MILIKI?</h2>
 
-  <div class="layanan-grid-modern">
-    <div class="layanan-card-modern">
-      <a href="https://s.id/FormLayananTTE-KotaBogor" style="color: inherit;text-decoration: none;" target="_blank">
-      <i class="fas fa-file-signature"></i>
-      <p>Pengajuan TTE</p>
-      </a>
+  <!-- 4 Layanan Pertama -->
+  <div class="layanan-container">
+    <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Selatan</p>
     </div>
-    <div class="layanan-card-modern">
-  <a href="https://wa.me/6281122882233" style="color: inherit;text-decoration: none;" target="_blank">
-    <i class="fas fa-comments"></i>
-    <p>Chat Bogor<br>Citizen Support</p>
-  </a>
-</div>
-    <div class="layanan-card-modern">
-      <i class="fas fa-envelope"></i>
-      <p>Pembuatan<br>Email Dinas</p>
-    </div>
-    <div class="layanan-card-modern">
-      <a href="https://ppid.kotabogor.go.id/" style="text-decoration: none; color: inherit;" target="_blank">
-      <i class="fas fa-database"></i>
+    <div class="layanan">
+      <i class="fa fa-file"></i>
       <p>PPID</p>
-      </a>
+    </div>
+    <div class="layanan">
+      <i class="fa fa-envelope"></i>
+      <p>Chat Bogor Citizen Support</p>
+    </div>
+    <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Barat</p>
     </div>
   </div>
+
+  <!-- 4 Layanan Tambahan -->
+  <div class="layanan-container" id="moreLayanan">
+  <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Tengah</p>
+    </div>
+    <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Timur</p>
+    </div>
+    <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Utara</p>
+    </div>
+    <div class="layanan">
+      <i class="fa fa-globe"></i>
+      <p>Website Kecamatan Bogor Barat</p>
+    </div>
+  </div>
+
+  <!-- Tombol Selengkapnya -->
+  <button class="btn-selengkapnya" id="btnToggle">Selengkapnya</button>
 </section>
 
 <!-- Layanan -->
@@ -443,6 +460,18 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 });
+    const btn = document.getElementById("btnToggle");
+    const more = document.getElementById("moreLayanan");
+
+    btn.addEventListener("click", () => {
+      if (more.style.display === "none" || more.style.display === "") {
+        more.style.display = "flex"; // munculkan dengan flex
+        btn.textContent = "Sembunyikan";
+      } else {
+        more.style.display = "none"; // sembunyikan lagi
+        btn.textContent = "Selengkapnya";
+      }
+    });
 </script>
 </body>
 </html>

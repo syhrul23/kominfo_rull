@@ -107,5 +107,6 @@ window.onclick = function(event) {
     modalMonitoring.style.display = 'none';
   }
 }
+
 });
 
