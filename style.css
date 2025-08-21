@@ -771,7 +771,7 @@ object-position: center center; /* Pastikan tengah yang muncul */
     background: #3b7d95;
     color: white;
     width: 250px;
-    height: 150px;
+    height: 200px;
     border-radius: 12px;
     display: flex;
     flex-direction: column;
