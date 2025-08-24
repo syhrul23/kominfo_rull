@@ -74,6 +74,7 @@ header {
   margin: -13px;
   padding: 0px;
 }
+
 .nav-menu a {
   color: #3f7d9a;
   text-decoration: none;
@@ -376,148 +377,58 @@ modal {
 
 .sejarah-container {
   background-color: #ffffff;
-  max-width: 900px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 50px;
   border-radius: 14px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.15);
 }
-    h2 {
-    font-size: 36px;
-    font-weight: bold;
-    color: #222;
-    max-width: 1200px;
-    text-align: left;
-    margin: 0 auto 20px auto; 
-    margin-top: 60px; /* <-- Ubah nilai ini sesuai kebutuhan */
-}
 
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    .sambutan-wrapper {
+      display: flex;
+      align-items: flex-start;
       gap: 30px;
-      max-width: 1000px;
-      margin: 20px auto;
-    }
-
-    .news-card {
-      background: white;
+      background: #fff;
+      padding: 25px;
       border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-      transition: transform 0.3s ease;
+      max-width: 1100px;
+      margin: auto;
+      margin-top: -28px;
     }
 
-    .news-card img {
-      display: block;
+    .sambutan-photo {
+      flex: 0 0 250px;
+    }
+
+    .sambutan-photo img {
       width: 100%;
-      height: 180px;
-      object-fit: cover;
-      cursor: pointer;
-      transition: opacity 0.3s ease;
-    }
-
-    .news-card img:hover {
-        opacity: 0.7;
-    }
-
-    .modal-image-popup {
-      display: none; /* Hidden by default */
-      position: fixed; /* Stay in place */
-      z-index: 1001; /* Sit on top of everything */
-      padding-top: 60px; /* Location of the box */
-      left: 0;
-      top: 0;
-      width: 100%; /* Full width */
-      height: 100%; /* Full height */
-      overflow: auto; /* Enable scroll if needed */
-      background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
-    }
-
-    /* Modal Content (Image) */
-    .modal-image-content {
-      margin: auto;
-      display: block;
-      width: 80%;
-      max-width: 800px;
       border-radius: 8px;
-      animation-name: zoom;
-      animation-duration: 0.5s;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      margin-top: 40%;
     }
 
-    /* Caption of Modal Image */
-    #caption-popup {
-      margin: auto;
+    .sambutan-text {
+      flex: 1;
+      line-height: 1.7;
+      font-size: 15px;
+      text-align: justify;
+    }
+
+    .sambutan-text p {
+      margin-bottom: 16px;
+    }
+
+    .sambutan-text strong {
       display: block;
-      width: 80%;
-      max-width: 800px;
-      text-align: center;
-      color: #ccc;
-      padding: 15px 0;
-    }
-
-    /* Add Animation */
-    @keyframes zoom {
-      from {transform: scale(0.1)}
-      to {transform: scale(1)}
-    }
-
-    /* The Close Button */
-    .close-popup {
-      position: absolute;
-      top: 15px;
-      right: 35px;
-      color: #f1f1f1;
-      font-size: 40px;
-      font-weight: bold;
-      transition: 0.3s;
-    }
-
-    .close-popup:hover,
-    .close-popup:focus {
-      color: #bbb;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .news-card .caption {
-      padding: 15px;
+      margin-top: 20px;
       font-size: 16px;
-      font-weight: bold;
-      color: #222;
-      text-align: center;
+      color: #000;
     }
 
-    .news-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 24px rgba(0,0,0,0.1);
-    }
 
-    .btn-lihat {
-      display: inline-block;
-      background-color: #346e8c;
-      color: white;
-      padding: 10px 25px;
-      border-radius: 20px;
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: bold;
-      margin: 40px auto 0;
-      transition: background-color 0.3s ease;
-    }
-    .btn-lihat:hover {
-      background-color: #274f68;
-    }
-
-    hr {
-      margin-top: 60px;
-      height: 2px;
-      background: #222;
-      border: none;
-      width: 90%;
-      margin-left: auto;
-      margin-right: auto;
-    }
- footer {
+    footer {
       background-color: #1a192a;
       padding: 23px 20px;
       display: flex;
@@ -607,7 +518,6 @@ modal {
 }
 
 
-
     .asw-menu-btn {
   display: none !important;
 }
@@ -675,7 +585,18 @@ modal {
         padding: 20px 15px; /* Padding konten dikurangi */
         margin-top: -40px; /* Margin top konten disesuaikan */
     }
-.floating-icon-bar {
+    .visi {
+        font-size: 16px; /* Ukuran font visi dikurangi */
+        margin: 15px 0 20px; /* Margin visi dikurangi */
+    }
+    .misi-list {
+        font-size: 14px; /* Ukuran font misi dikurangi */
+        padding-left: 10px; /* Padding kiri misi dikurangi */
+        line-height: 1.8; /* Line height misi dikurangi sedikit */
+    }
+
+    /* --- FLOATING ICONS --- */
+    .floating-icon-bar {
         right: 5px; /* Posisi ikon melayang disesuaikan */
         gap: 8px; /* Jarak antar ikon dikurangi */
     }
@@ -689,41 +610,17 @@ modal {
     .tooltip-text {
         display: none;
     }
-
-    /* --- FOOTER --- */
-    .footer {
-        padding: 40px 15px 15px; /* Padding footer dikurangi */
-    }
     .footer-container {
-        gap: 20px; /* Jarak antar elemen footer dikurangi */
-    }
-    .footer-map iframe {
-        height: 150px; /* Tinggi peta dikurangi */
-        max-width: 280px; /* Lebar peta dikurangi */
-    }
-    .footer-kontak h4, .footer-statistik h4 {
-        font-size: 16px; /* Ukuran font judul footer dikurangi */
-        margin-bottom: 10px; /* Margin bawah judul footer dikurangi */
-        padding-bottom: 3px; /* Padding bawah judul footer dikurangi */
-    }
-    .footer-kontak p {
-        font-size: 12px; /* Ukuran font teks kontak dikurangi */
-        line-height: 1.4; /* Line height teks kontak dikurangi */
-    }
-    .sosmed a img {
-        width: 24px; /* Ukuran ikon sosmed dikurangi */
-        height: 24px; /* Ukuran ikon sosmed dikurangi */
-        margin-right: 8px; /* Margin kanan ikon sosmed dikurangi */
-    }
-    .footer-statistik ul {
-        font-size: 12px; /* Ukuran font statistik dikurangi */
-    }
-    .footer-statistik ul li {
-        margin-bottom: 6px; /* Margin bawah item statistik dikurangi */
-        gap: 10px; /* Jarak antar item statistik dikurangi */
-    }
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-left: 0;
+  }
+  .footer-col {
+    min-width: unset;
+  }
 }
- 
+
 @media (max-width: 915px) {
     /* --- NAVBAR & HEADER --- */
     header {
@@ -800,6 +697,15 @@ modal {
     .sejarah-container {
         padding: 20px 15px;
         margin-top: -40px;
+    }
+    .visi {
+        font-size: 16px;
+        margin: 15px 0 20px;
+    }
+    .misi-list {
+        font-size: 14px;
+        padding-left: 10px;
+        line-height: 1.8;
     }
 
     /* --- FLOATING ICONS --- */

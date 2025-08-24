@@ -312,84 +312,6 @@ modal {
     background-color: #4CAF50; /* Warna hijau */
     color: white;
 }
-
-.search-box {
-  margin-top: 30px;
-  border:none;
-  align-items: center;
-}
-
-.search-container {
-  position: relative;
-  width: 100%;
-  max-width: 600px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 20px;
-}
-
-.search-container i {
-  position: absolute;
-  left: 30%;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #666;
-  font-size: 15px;
- 
-}
-
-.search-container input {
-  width: 100%;
-  padding: 10px 10px 10px 35px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  border-radius: 50px;
-  text-align: center;
-  background-color: rgba(255, 255, 255, 0.5);
-}
-
-.search-results-container {
-    background-color: white;
-    padding: 20px;
-    margin-top: 15px; /* Jarak dari search bar */
-    border-radius: 10px;
-    position: absolute; /* Penting agar bisa mengambang di atas konten lain */
-    width: 80%;
-    max-width: 600px;
-    z-index: 10000;
-    left: 50%;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
-    transform: translateX(-50%);
-    display: none; /* Sembunyikan secara default */
-    text-align: left;
-}
-
-.search-results-container .result-item {
-    padding: 10px;
-    border-bottom: 1px solid #eee;
-}
-
-.search-results-container .result-item:last-child {
-    border-bottom: none; /* Hilangkan border untuk item terakhir */
-}
-
-.search-results-container .result-item a {
-    text-decoration: none;
-    color: #3f7d9a;
-    font-weight: bold;
-    display: block;
-}
-
-.search-results-container .result-item a:hover {
-    color: #dd8c43;
-}
-
-/* .search-results-container .result-item p {
-    font-size: 14px;
-    color: #555;
-    margin: 4px 0 0 0;
-} */
-
  
 /* Aturan dasar untuk setiap item carousel */
 .carousel-inner .carousel-item {
@@ -438,7 +360,7 @@ object-position: center center; /* Pastikan tengah yang muncul */
   display: flex;
   justify-content: center;
   padding: 40px 20px;
-  background-color: #faf9f5;
+  background-color: #fff;
 }
 
 .container-inner {
@@ -528,42 +450,82 @@ object-position: center center; /* Pastikan tengah yang muncul */
   margin-bottom: 30px;
 }
 
-.cardkepala {
-  display: flex;
-  align-items: center;       /* Foto di tengah sejajar teks */
-  gap: 30px;                 /* Jarak antara foto & teks */
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0px 4px 20px rgba(0,0,0,0.12);
-  max-width: 1200px;         /* Lebarkan card */
-  margin: auto;
-  padding: 40px;             /* Lebih lega */
-}
+.containerkepala {
+      max-width: 1053px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+      margin-top: 10px;
+    }
 
-.image-box {
-  flex: 1;
-  display: flex;
-  justify-content: center;   /* Foto ditengah horizontal */
-  align-items: center;       /* Foto ditengah vertikal */
-}
+    .containerkepala h2 {
+      color: #2b547e;
+      margin-bottom: 30px;
+      font-size: 30px;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
 
-.image-box img {
-  width: 100%;
-  max-width: 260px;          /* Besarkan dikit */
-  border-radius: 8px;
-}
+    .cardkepala {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+      gap: 20px;
+    }
 
-.text-box {
-  flex: 2.5;                 /* Supaya teks lebih lebar dibanding gambar */
-  line-height: 1.8;
-  text-align: justify;
-}
+    .cardkepala img {
+      width: 200px;
+      border-radius: 8px;
+      margin-right: 20px;
+    }
 
-.signature {
-  margin-top: 20px;
-  font-weight: bold;
-}
+    .card-content {
+      flex: 1;
+    }
 
+    .card-content h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .card-content h4 {
+      margin: 5px 0 15px;
+      font-size: 14px;
+      font-weight: normal;
+      color: #444;
+      padding-bottom: 5px;
+      border-bottom: 2px solid #2b547e; /* 🔹 garis bawah */
+      display: inline-block; /* supaya garis hanya sepanjang teks */
+    }
+
+    .card-content p {
+      line-height: 1.6;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .btnkepala {
+      display: inline-block;
+      padding: 10px 22px;
+      background-color: #fff;
+      color: #2b547e;
+      border: 1px solid #2b547e;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btnkepala:hover {
+      background-color: #2b547e;
+      color: white;
+    }
 .agenda-widget {
   flex: 1;
   background-color: white;
@@ -686,13 +648,14 @@ object-position: center center; /* Pastikan tengah yang muncul */
 .pejabat {
   text-align: center;
   padding: 60px 20px;
-  background-color: #ffffff;
+  background-color: #faf9f5;
   color: #333;
 }
 
 .pejabat h2 {
   font-size: 28px;
   margin-bottom: 10px;
+  margin-top: -20px;
 }
 
 .pejabat p {
@@ -708,30 +671,9 @@ object-position: center center; /* Pastikan tengah yang muncul */
   gap: 25px;
 }
 
-.pejabat-card {
-  width: 160px;
-  height: 260px;
-  background-color: #fff;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  border-radius: 6px;
-  overflow: hidden;
-  transition: transform 0.3s;
-}
-
-.pejabat-card:hover {
-  transform: translateY(-5px);
-}
-
-.pejabat-card img {
-  width: 100%;
-  height: 60%;
-  object-fit: cover;
-  display: block;
-}
-
 /* Tombol */
 .btn-wrapper {
-  margin-top: 40px;
+  margin-top: -6px;
 }
 
 .btn-lihat {
@@ -751,7 +693,8 @@ object-position: center center; /* Pastikan tengah yang muncul */
 .layanan-baru {
   text-align: center;
   padding: 60px 20px;
-  background-color: #fff;
+  margin-top: 3px;
+  background-color: #faf9f5;
 }
 
     h2 {
@@ -763,27 +706,30 @@ object-position: center center; /* Pastikan tengah yang muncul */
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 20px;
+      gap: 38px;
       margin-bottom: 20px;
+      margin-top: 30px;
     }
 
 .layanan {
-    background: #3b7d95;
-    color: white;
-    width: 250px;
-    height: 200px;
-    border-radius: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    transition: 0.3s;
-    cursor: pointer;
-    margin-top: 20px;
+   background-color: #3f7d9a;
+  color: white;
+  border-radius: 20px;
+  padding: 40px 20px;
+  width: 180px;
+  min-height: 240px;
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+  justify-content: space-between; 
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s;
 }
 
     .layanan:hover {
-      background: #2e5f70;
+      background: #dd8c43;
       transform: translateY(-5px);
     }
 
@@ -791,14 +737,16 @@ object-position: center center; /* Pastikan tengah yang muncul */
       font-size: 40px;
       margin-bottom: 10px;
     }
+#moreLayanan {
+  display: none; /* awalnya disembunyikan */
+}
 
-    /* Awalnya sembunyikan layanan tambahan */
-    #moreLayanan {
-      display: none;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
+#moreLayanan.show {
+  display: flex;  /* ditampilkan saat ada class show */
+  gap: 20px;
+  margin-top: 20px;
+  justify-content: center;
+}
 
     .btn-selengkapnya {
       background: #3b7d95;
@@ -808,98 +756,16 @@ object-position: center center; /* Pastikan tengah yang muncul */
       border-radius: 8px;
       cursor: pointer;
       font-size: 16px;
+      margin-top: 23px;
+      margin-bottom: 20px;
     }
 
     .btn-selengkapnya:hover {
-      background: #2e5f70;
+      background: #dd8c43;
     }
 
-.banner-bogor {
-  background-color: #dd8c43; /* Warna kuning khas Bogor */
-  padding: 20px 40px;
-}
-
-/* === Banner Pemerintah Kota Bogor === */
-.banner-bogor {
-  background-color: #ffcc00;
-  padding: 20px 0;
-  width: 100%;
-  height: 200px;
-  margin-top: 30px;
-}
-
-.banner-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.banner-bogor {
-  background-color: #dd8c43;; /* Warna kuning khas Bogor */
-  padding: 20px 40px;
-}
-
-.banner-container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.logo-bogor {
-  width: 150px;
-  height: auto;
-  margin-top: 15px;
-  margin-left: 15%; 
-
-}
-
-.banner-bogor h1 {
-  color: #ffffff;
-  font-size: 45px;
-  font-weight: 800;
-  flex: 1;
-  font-family: 'Montserat', sans-serif;
-  align-items: center;
-  margin-top: 20px;
-}
-
-.banner-btn {
-  background-color: #3f7d9a;
-  color: white;
-  border: none;
-  border-radius: 12px;
-  width: 100px;
-  height: 35px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-weight: bold;
-  transition: transform 0.3s;
-}
-
-.banner-btn i {
-  margin-left: 6px;
-  transition: transform 0.3s;
-}
-
-.banner-link-wrapper {
-  text-decoration: none;
-  color: inherit;
-  display: block;
-}
-
-.banner-btn:hover {
-  cursor: pointer;
-  color: #ffffff;
-}
-
 .link-terkait {
-  background-color: #ebebec;
+  background-color: #fff;
   text-align: center;
   padding: 60px 20px;
 }

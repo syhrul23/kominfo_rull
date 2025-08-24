@@ -365,73 +365,62 @@ modal {
   margin-top: 20px;
 }
 
-.struktur-container {
+   .pegawai-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      margin-bottom: 20px;
+    }
+    
+    .pegawai-wrapper h2 {
+      font-size: 20px;
+      margin: 40px 0 20px;
+      border-left: 4px solid #2bb4f3;
+      padding-left: 10px;
+      color: #333;
+    }
+
+    .pegawai-container {
       display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .pegawai-kepala {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-
-    .pegawai-kepala img {
-      width: 150px;
-      height: auto;
-      border-radius: 6px;
+      flex-wrap: wrap;
+      gap: 50px;
     }
 
     .pegawai-card {
-      background: #ffffff;
+      background: #fff;
       border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-      padding: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 180px;
       text-align: center;
-      max-width: 200px;
-      margin: 10px;
-      height: auto;
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .pegawai-card:hover {
+      transform: translateY(-5px);
     }
 
     .pegawai-card img {
       width: 100%;
-      border-radius: 4px;
+      height: 220px;
+      object-fit: cover;
+      margin-top: 10px;
     }
 
-    .pegawai-card h4 {
-      margin: 10px 0 5px;
-      font-size: 14px;
-      font-weight: 700;
-      color: #222;
+    .pegawai-info {
+      padding: 12px;
     }
 
-    .pegawai-card p {
+    .pegawai-info h3 {
+      margin: 8px 0 5px;
+      font-size: 16px;
+      color: #111;
+    }
+
+    .pegawai-info p {
       margin: 0;
-      font-size: 12px;
+      font-size: 13px;
       color: #555;
     }
-
-    .pegawai-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: start;
-      gap: 8px;
-      max-width: 100vh;
-      grid-template-columns: repeat(4, 1fr);
-      max-width: 1200px; /* opsional, agar tidak terlalu lebar */
-        margin: 0;
-        margin-left: 140px;
-    }
-
-    h3.section-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: #333;
-      margin-bottom: 20px;
-      text-align: center;
-      text-transform: uppercase;
-    }
-
   footer {
       background-color: #1a192a;
       padding: 23px 20px;
